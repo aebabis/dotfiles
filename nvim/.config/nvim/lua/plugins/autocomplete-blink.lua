@@ -6,7 +6,6 @@ vim.pack.add({
 	{ src = 'https://github.com/Saghen/blink.cmp', version = 'v1' },
 })
 
-require('luasnip.loaders.from_vscode').lazy_load()
 require('blink.cmp').setup({
 	keymap = {
 		preset = 'default',

@@ -1,6 +1,4 @@
--- lazy.nvim calls vim.loader.enable(); suppress it to avoid ENAMETOOLONG
--- on vim.pack's deep cache paths (site/pack/core/opt/...). Remove once lazy is gone.
-vim.loader.enable = function() end
+vim.loader.enable()
 vim.cmd('source ~/.vimrc');
 
 -- vim.pack plugins
