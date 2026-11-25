@@ -1,7 +1,6 @@
 -- https://gist.github.com/smnatale/2dd6cfb0d96818bbe44c03dc3d92f3d5
 
 vim.pack.add({
-	{ src = 'https://github.com/L3MON4D3/LuaSnip' },
 	{ src = 'https://github.com/rafamadriz/friendly-snippets' },
 	{ src = 'https://github.com/Saghen/blink.cmp', version = 'v1' },
 })
