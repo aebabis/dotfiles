@@ -25,6 +25,4 @@ vim.filetype.add({
     ['Dockerfile%..*'] = { 'dockerfile', { priority = math.huge } }
   }
 })
-require('config.autocmd')
-
 vim.cmd.colorscheme('nightfox')
